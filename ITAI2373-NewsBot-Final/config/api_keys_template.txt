@@ -1,0 +1,3 @@
+# API keys (do not commit real keys)
+HUGGINGFACE_API_KEY=
+TRANSLATION_API_KEY=
